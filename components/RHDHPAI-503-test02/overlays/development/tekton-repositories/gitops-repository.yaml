@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: RHDHPAI-503-test02-gitops-repository
+spec:
+  url: https://github.com/rhdh-JslYoon-org/RHDHPAI-503-test03-gitops
